@@ -29,7 +29,6 @@ const Registration = () => {
       console.log("Registration Response:", data);
 
       if (response.ok) {
-        // ✅ Token thakle save korbo
         if (data.data?.accessToken && data.data?.refreshToken) {
           localStorage.setItem("accessToken", data.data.accessToken);
           localStorage.setItem("refreshToken", data.data.refreshToken);
